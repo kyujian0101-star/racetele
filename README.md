@@ -29,6 +29,7 @@ RaceTele records and analyses your driving telemetry so you can see — in numbe
 **UDP relay**
 - Forwards incoming telemetry untouched to other apps, so RaceTele can run alongside SimHub and the Fanatec App
 - Relay targets are a named list (add / edit / delete, per-target on/off, saved between sessions)
+- Design notes: [ARCHITECTURE.md](ARCHITECTURE.md) — how the UDP relay works
 
 ## Requirements
 
